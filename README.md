@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ascii-art-text (1).png" alt="CHECK.PY Logo" width="500"/>
+  <img src="ascii-art-text (1).png" alt="CHECK.PY Logo" width="400"/>
 </p>
 
 <h1 align="center">CHECK.PY — CVE Scanner v2.0</h1>
